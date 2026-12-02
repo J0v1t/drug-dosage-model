@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "web",
+  "functions": {
+    "api/simulate.py": {
+      "maxDuration": 30,
+      "excludeFiles": "{.scratch/**,tmp/**,tests/**,docs/**,web/**}"
+    }
+  }
+}
