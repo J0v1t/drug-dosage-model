@@ -1,6 +1,6 @@
 # Small Dose
 
-Live application: https://drug-dosage-model.vercel.app
+Live application: https://smalldose.vercel.app
 
 Local pharmacokinetics simulation with a pixel art interface. Python integrates an oral absorption depot and one systemic compartment. The browser displays the same numerical results in the graph, readouts and body animation.
 
